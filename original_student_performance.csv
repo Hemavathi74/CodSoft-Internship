@@ -1,0 +1,13 @@
+Student_ID,Name,Age,Gender,Marks,Department
+101,Arun,20.0,Male,85.0,IT
+102,Priya,21.0,Female,90.0,CSE
+103,Kumar,20.0,male,,it
+104,Divya,22.0,Female,78.0,ECE
+104,Divya,22.0,Female,78.0,ECE
+105, Ravi ,,Male,65.0,IT
+106,Anu,21.0,FEMALE,95.0,cse
+107,Meena,19.0,,88.0,ECE
+108,Suresh,23.0,Male,72.0,IT
+109,Kavya,20.0,Female,,CSE
+110,   ,21.0,Female,81.0,ECE
+111,Vijay,22.0,Male,105.0,IT
